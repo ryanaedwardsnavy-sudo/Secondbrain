@@ -30,6 +30,10 @@ raw/  ──ingest──▶  wiki/  ──compile──▶  output/
 5. **Conflicts get flagged, not resolved silently.** If a new source contradicts a note, add a `## Open questions` entry citing both.
 6. **Style:** Oxford comma, direct phrasing, no filler. Imperial units unless the source is metric and the context needs it.
 
+## Other agents
+
+This vault is shared with Codex, ChatGPT, and Gemini. [`AGENTS.md`](AGENTS.md) holds the multi-agent rules (who writes where, the per-agent `inbox/`, and the fold-in). Outside GitHub, you're `claude`: write new captures to `inbox/claude/` unless Ryan asks you to ingest, compile, lint, or fold in. Setup lives in `docs/multi-agent-hub.md`.
+
 ## Skills
 
 - `/ingest`: file a new source into `raw/` and fold it into `wiki/`.
